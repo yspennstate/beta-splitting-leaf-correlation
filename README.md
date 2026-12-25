@@ -1,5 +1,7 @@
 # Correlation of leaf heights at mesoscopic separation in the critical beta-splitting tree
 
+Zenodo: [doi:10.5281/zenodo.24069908](https://doi.org/10.5281/zenodo.24069908) (all versions).
+
 Yitzchak Shmalo
 
 In the critical beta-splitting random tree on n leaves, closed into a cycle, take a uniformly random leaf and the leaf r places further round the cycle. Aldous and Janson (The critical beta-splitting random tree II: overview and open problems, arXiv:2303.02529, Section 3.9, Open Problem 1) asked for a proof that the correlation of the two leaf heights tends to 1 - α when log r_n / log n tends to α in [0, 1]. The paper proves that, uniformly in 1 ≤ r ≤ n/2, the covariance of the two heights is σ² log(n/r) + O(√log n) and the variance of one height is σ² log n + O(√log n), with σ² = 2ζ(3)/ζ(2)³. So the correlation equals 1 - log r / log n + O((log n)^(-1/2)), which answers the question. The proof uses a potential of each leaf's position in its clade that decreases at rate ζ(2) up to square-integrable errors, and compares the two martingales it produces up to the cut that separates the two leaves.

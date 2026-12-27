@@ -1,5 +1,7 @@
 # Correlation of leaf heights at mesoscopic separation in the critical beta-splitting tree
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24069908](https://doi.org/10.5281/zenodo.24069908) (all versions).
 
 Yitzchak Shmalo
